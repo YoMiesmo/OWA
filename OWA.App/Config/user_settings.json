@@ -1,0 +1,26 @@
+﻿{
+  "hotkeys": {
+    "toggleOverlay": "Ctrl+Alt+F9",
+    "toggleInteraction": "Ctrl+Alt+F10",
+    "computeNow": "Ctrl+Alt+F12"
+  },
+  "logging": {
+    "enabled": true,
+    "path": "APP/logs/OWA.log",
+    "maxFiles": 5,
+    "maxSizeMB": 10
+  },
+  "ui": {
+    "language": "es_ES",
+    "overlayClickThroughOnStart": false
+  },
+  "db": {
+    "basePath": "APP/DataBase/"
+  },
+  "engine": {
+    "active": "deterministic"
+  },
+  "lol": {
+    "installPath": ""   // ruta absoluta a la carpeta "League of Legends". Si vacío: autodetección.
+  }
+}

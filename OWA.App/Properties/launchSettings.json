@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "OWA.App": {
+      "commandName": "Project",
+      "sqlDebugging": false,
+      "nativeDebugging": false
+    }
+  }
+}

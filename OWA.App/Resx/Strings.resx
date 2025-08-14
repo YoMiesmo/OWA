@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>2.0</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+
+	<data name="App_Title" xml:space="preserve"><value>OWA</value></data>
+	<!-- ConfigWindow -->
+	<data name="Config_Title" xml:space="preserve"><value>Configuración</value></data>
+	<data name="Config_ClientState" xml:space="preserve"><value>ESTADO DEL CLIENTE:</value></data>
+	<data name="Config_Header" xml:space="preserve"><value>CONFIGURACIÓN</value></data>
+	<data name="Config_Hotkeys" xml:space="preserve"><value>ATAJOS DE TECLADO</value></data>
+	<data name="Config_Hk_ToggleOverlay" xml:space="preserve"><value>Mostrar/ocultar Overlay:</value></data>
+	<data name="Config_Hk_ToggleInteraction" xml:space="preserve"><value>Activar Interacción Overlay:</value></data>
+	<data name="Config_Hk_ComputeNow" xml:space="preserve"><value>Generar cálculos:</value></data>
+	<data name="Config_Change" xml:space="preserve"><value>Cambiar</value></data>
+	<data name="Config_Hk_PressCombo" xml:space="preserve"><value>Pulsa Ctrl+Alt+[tecla]…</value></data>
+	<data name="Config_Hk_NotAllowed" xml:space="preserve"><value>Combinación no permitida. Repite la captura.</value></data>
+	<data name="Config_Hk_Empty" xml:space="preserve"><value>Los atajos no pueden estar vacíos.</value></data>
+	<data name="Config_Hk_Duplicated" xml:space="preserve"><value>Los atajos no pueden repetirse entre sí.</value></data>
+
+	<data name="Config_EngineModel" xml:space="preserve"><value>MODELO DE GENERACIÓN DE SUGERENCIAS</value></data>
+	<data name="Config_Engine_DeterministicV1" xml:space="preserve"><value>Determinista v1</value></data>
+
+	<data name="Config_Logs" xml:space="preserve"><value>SISTEMA DE LOGS</value></data>
+	<data name="Config_Logs_Enable" xml:space="preserve"><value>Activar logs</value></data>
+	<data name="Config_Logs_Note" xml:space="preserve"><value>La carpeta del archivo de logs debe existir. OWA no la creará automáticamente.</value></data>
+	<data name="Config_Logs_PathError" xml:space="preserve"><value>Ruta de logs inaccesible o inexistente. Crea la carpeta y vuelve a intentarlo.</value></data>
+	<data name="Config_Logs_SelectFile" xml:space="preserve"><value>Selecciona el archivo de logs</value></data>
+
+	<data name="Config_Language" xml:space="preserve"><value>IDIOMA</value></data>
+	<data name="Config_LanguageNote" xml:space="preserve"><value>*Nota: Cambiar el idioma requiere reinicio de OWA.</value></data>
+	<data name="Config_Lang_ES" xml:space="preserve"><value>Español</value></data>
+	<data name="Config_Lang_EN" xml:space="preserve"><value>Inglés</value></data>
+
+	<data name="Config_About" xml:space="preserve"><value>ACERCA DE..</value></data>
+	<data name="Config_About_DbPath" xml:space="preserve"><value>Base de datos: {0}</value></data>
+	<data name="Config_About_Patch" xml:space="preserve"><value>Versión: {0}</value></data>
+	<data name="Config_Unknown" xml:space="preserve"><value>Desconocido</value></data>
+
+	<data name="Config_Save" xml:space="preserve"><value>Guardar</value></data>
+	<data name="Config_Close" xml:space="preserve"><value>Cerrar</value></data>
+
+	<!-- Fases LCU (localizadas) -->
+	<data name="Config_LCU_NotAvailable" xml:space="preserve"><value>No disponible</value></data>
+	<data name="Config_LCU_Phase_None" xml:space="preserve"><value>Ninguna</value></data>
+	<data name="Config_LCU_Phase_Lobby" xml:space="preserve"><value>Lobby</value></data>
+	<data name="Config_LCU_Phase_Searching" xml:space="preserve"><value>Buscando partida</value></data>
+	<data name="Config_LCU_Phase_ChampSelect" xml:space="preserve"><value>Selección de campeones</value></data>
+	<data name="Config_LCU_Phase_ReadyCheck" xml:space="preserve"><value>Confirmación de partida</value></data>
+	<data name="Config_LCU_Phase_Loading" xml:space="preserve"><value>Cargando partida</value></data>
+	<data name="Config_LCU_Phase_InProgress" xml:space="preserve"><value>En partida</value></data>
+	<data name="Config_LCU_Phase_EndOfGame" xml:space="preserve"><value>Post-partida</value></data>
+	<data name="Config_LCU_Phase_Unknown" xml:space="preserve"><value>Desconocida</value></data>
+	<data name="Welcome_LoadingConfig" xml:space="preserve"><value>Cargando configuración…</value></data>
+	<data name="Welcome_Logs_Prepare" xml:space="preserve"><value>Preparando logs…</value></data>
+	<data name="Welcome_Logs_PathError" xml:space="preserve"><value>Ruta de logs inaccesible o inexistente. Crea la carpeta indicada y reinicia OWA.</value></data>
+	<data name="Welcome_FS_Prepare" xml:space="preserve"><value>Preparando sistema de archivos…</value></data>
+	<data name="Welcome_DB_Migrating_Template" xml:space="preserve"><value>Migrando base de datos ({0})…</value></data>
+	<data name="Welcome_DB_Ready_Template" xml:space="preserve"><value>Base de datos {0} lista.</value></data>
+	<data name="Welcome_Catalog_Updating" xml:space="preserve"><value>Actualizando catálogo…</value></data>
+	<data name="Welcome_Catalog_Updated_Template" xml:space="preserve"><value>Catálogo actualizado (patch {0}).</value></data>
+	<data name="Welcome_Catalog_NoChanges_Template" xml:space="preserve"><value>Catálogo sin cambios (patch {0}).</value></data>
+	<data name="Welcome_Hotkeys_Registering" xml:space="preserve"><value>Registrando atajos…</value></data>
+	<data name="Welcome_Hotkeys_Registered" xml:space="preserve"><value>Atajos registrados.</value></data>
+	<data name="Welcome_Hotkeys_Warnings_Template" xml:space="preserve"><value>Atajos registrados con advertencias: {0}</value></data>
+	<data name="Welcome_LCU_Verifying" xml:space="preserve"><value>Verificando LCU…</value></data>
+	<data name="Welcome_LCU_NotAvailable" xml:space="preserve"><value>Abre el cliente de League of Legends e inicia sesión.</value></data>
+	<data name="Welcome_LCU_Available" xml:space="preserve"><value>LCU disponible.</value></data>
+	<data name="Welcome_Done" xml:space="preserve"><value>Listo. Abriendo configuración…</value></data>
+	<data name="Welcome_LoL_PathDetected_Template" xml:space="preserve"><value>Ruta LoL detectada: {0}</value></data>
+	<data name="Welcome_CriticalError_Template" xml:space="preserve"><value>Error crítico de arranque:
+{0}</value></data>
+</root>

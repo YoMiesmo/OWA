@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>2.0</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+
+	<data name="App_Title" xml:space="preserve"><value>OWA</value></data>
+
+	<data name="Config_Title" xml:space="preserve"><value>Settings</value></data>
+	<data name="Config_ClientState" xml:space="preserve"><value>CLIENT STATE:</value></data>
+	<data name="Config_Header" xml:space="preserve"><value>CONFIGURATION</value></data>
+	<data name="Config_Hotkeys" xml:space="preserve"><value>HOTKEYS</value></data>
+	<data name="Config_Hk_ToggleOverlay" xml:space="preserve"><value>Show/Hide Overlay:</value></data>
+	<data name="Config_Hk_ToggleInteraction" xml:space="preserve"><value>Enable Overlay Interaction:</value></data>
+	<data name="Config_Hk_ComputeNow" xml:space="preserve"><value>Compute now:</value></data>
+	<data name="Config_Change" xml:space="preserve"><value>Change</value></data>
+	<data name="Config_Hk_PressCombo" xml:space="preserve"><value>Press Ctrl+Alt+[key]…</value></data>
+	<data name="Config_Hk_NotAllowed" xml:space="preserve"><value>Combination not allowed. Try again.</value></data>
+	<data name="Config_Hk_Empty" xml:space="preserve"><value>Hotkeys cannot be empty.</value></data>
+	<data name="Config_Hk_Duplicated" xml:space="preserve"><value>Hotkeys cannot be duplicated.</value></data>
+
+	<data name="Config_EngineModel" xml:space="preserve"><value>RECOMMENDER ENGINE</value></data>
+	<data name="Config_Engine_DeterministicV1" xml:space="preserve"><value>Deterministic v1</value></data>
+
+	<data name="Config_Logs" xml:space="preserve"><value>LOGGING</value></data>
+	<data name="Config_Logs_Enable" xml:space="preserve"><value>Enable logs</value></data>
+	<data name="Config_Logs_Note" xml:space="preserve"><value>The logs folder must already exist. OWA will not create it.</value></data>
+	<data name="Config_Logs_PathError" xml:space="preserve"><value>Logs path is missing or inaccessible. Create the folder and try again.</value></data>
+	<data name="Config_Logs_SelectFile" xml:space="preserve"><value>Select log file</value></data>
+
+	<data name="Config_Language" xml:space="preserve"><value>LANGUAGE</value></data>
+	<data name="Config_LanguageNote" xml:space="preserve"><value>*Changing language requires restarting OWA.</value></data>
+	<data name="Config_Lang_ES" xml:space="preserve"><value>Spanish</value></data>
+	<data name="Config_Lang_EN" xml:space="preserve"><value>English</value></data>
+
+	<data name="Config_About" xml:space="preserve"><value>ABOUT</value></data>
+	<data name="Config_About_DbPath" xml:space="preserve"><value>Database: {0}</value></data>
+	<data name="Config_About_Patch" xml:space="preserve"><value>Patch: {0}</value></data>
+	<data name="Config_Unknown" xml:space="preserve"><value>Unknown</value></data>
+
+	<data name="Config_Save" xml:space="preserve"><value>Save</value></data>
+	<data name="Config_Close" xml:space="preserve"><value>Close</value></data>
+
+	<!-- LCU phases -->
+	<data name="Config_LCU_NotAvailable" xml:space="preserve"><value>Unavailable</value></data>
+	<data name="Config_LCU_Phase_None" xml:space="preserve"><value>None</value></data>
+	<data name="Config_LCU_Phase_Lobby" xml:space="preserve"><value>Lobby</value></data>
+	<data name="Config_LCU_Phase_Searching" xml:space="preserve"><value>Searching</value></data>
+	<data name="Config_LCU_Phase_ChampSelect" xml:space="preserve"><value>Champion select</value></data>
+	<data name="Config_LCU_Phase_ReadyCheck" xml:space="preserve"><value>Ready check</value></data>
+	<data name="Config_LCU_Phase_Loading" xml:space="preserve"><value>Loading</value></data>
+	<data name="Config_LCU_Phase_InProgress" xml:space="preserve"><value>In game</value></data>
+	<data name="Config_LCU_Phase_EndOfGame" xml:space="preserve"><value>End of game</value></data>
+	<data name="Config_LCU_Phase_Unknown" xml:space="preserve"><value>Unknown</value></data>
+	
+	<data name="Welcome_LoadingConfig" xml:space="preserve"><value>Loading configuration…</value></data>
+	<data name="Welcome_Logs_Prepare" xml:space="preserve"><value>Preparing logs…</value></data>
+	<data name="Welcome_Logs_PathError" xml:space="preserve"><value>Logs path inaccessible or missing. Create the folder and restart OWA.</value></data>
+	<data name="Welcome_FS_Prepare" xml:space="preserve"><value>Preparing file system…</value></data>
+	<data name="Welcome_DB_Migrating_Template" xml:space="preserve"><value>Migrating database ({0})…</value></data>
+	<data name="Welcome_DB_Ready_Template" xml:space="preserve"><value>Database {0} ready.</value></data>
+	<data name="Welcome_Catalog_Updating" xml:space="preserve"><value>Updating catalog…</value></data>
+	<data name="Welcome_Catalog_Updated_Template" xml:space="preserve"><value>Catalog updated (patch {0}).</value></data>
+	<data name="Welcome_Catalog_NoChanges_Template" xml:space="preserve"><value>Catalog unchanged (patch {0}).</value></data>
+	<data name="Welcome_Hotkeys_Registering" xml:space="preserve"><value>Registering hotkeys…</value></data>
+	<data name="Welcome_Hotkeys_Registered" xml:space="preserve"><value>Hotkeys registered.</value></data>
+	<data name="Welcome_Hotkeys_Warnings_Template" xml:space="preserve"><value>Hotkeys registered with warnings: {0}</value></data>
+	<data name="Welcome_LCU_Verifying" xml:space="preserve"><value>Verifying LCU…</value></data>
+	<data name="Welcome_LCU_NotAvailable" xml:space="preserve"><value>Open the League of Legends client and sign in.</value></data>
+	<data name="Welcome_LCU_Available" xml:space="preserve"><value>LCU available.</value></data>
+	<data name="Welcome_Done" xml:space="preserve"><value>Ready. Opening configuration…</value></data>
+	<data name="Welcome_LoL_PathDetected_Template" xml:space="preserve"><value>Detected LoL path: {0}</value></data>
+	<data name="Welcome_CriticalError_Template" xml:space="preserve"><value>Critical startup error:
+{0}</value></data>
+</root>

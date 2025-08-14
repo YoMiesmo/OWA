@@ -1,0 +1,18 @@
+﻿<!-- OWA.Infrastructure/OWA.Infrastructure.csproj -->
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>net8.0-windows</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<AssemblyName>OWA.Infrastructure</AssemblyName>
+		<RootNamespace>OWA.Infrastructure</RootNamespace>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.8" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <ProjectReference Include="..\OWA.Core\OWA.Core.csproj" />
+	</ItemGroup>
+</Project>

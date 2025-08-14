@@ -1,0 +1,28 @@
+﻿<!-- OWA.App/OWA.App.csproj -->
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net8.0-windows</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<UseWPF>true</UseWPF>
+		<AssemblyName>OWA.App</AssemblyName>
+		<RootNamespace>OWA.App</RootNamespace>
+	</PropertyGroup>
+
+	<ItemGroup>
+	  <None Remove="Resources\Images\config_bg.png" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\OWA.Core\OWA.Core.csproj" />
+		<ProjectReference Include="..\OWA.Infrastructure\OWA.Infrastructure.csproj" />
+	</ItemGroup>
+
+	<!-- Recursos estáticos (logo) -->
+	<ItemGroup>
+		<Resource Include="Resources\Images\config_bg.png" />
+		<Resource Include="Resources\Images\logo.png" />
+	</ItemGroup>
+</Project>

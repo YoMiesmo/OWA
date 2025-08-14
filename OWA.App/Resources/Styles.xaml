@@ -1,0 +1,13 @@
+﻿<!-- OWA.App/Resources/Styles.xaml -->
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- Estilo base oscuro afin a LoL (2.1 / 2.2) -->
+    <SolidColorBrush x:Key="BgDark" Color="#121318"/>
+    <SolidColorBrush x:Key="FgLight" Color="#E6E6E6"/>
+    <Style TargetType="Window">
+        <Setter Property="Background" Value="{StaticResource BgDark}"/>
+        <Setter Property="Foreground" Value="{StaticResource FgLight}"/>
+        <Setter Property="FontFamily" Value="Segoe UI"/>
+        <Setter Property="FontSize" Value="14"/>
+    </Style>
+</ResourceDictionary>

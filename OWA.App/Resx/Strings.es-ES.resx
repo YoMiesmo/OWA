@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>2.0</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+
+	<data name="App_Title" xml:space="preserve"><value>OWA</value></data>
+
+	<data name="Welcome_LoadingConfig" xml:space="preserve"><value>Cargando configuración…</value></data>
+	<data name="Welcome_Logs_Prepare" xml:space="preserve"><value>Preparando logs…</value></data>
+	<data name="Welcome_Logs_PathError" xml:space="preserve"><value>Ruta de logs inaccesible o inexistente. Crea la carpeta indicada y reinicia OWA.</value></data>
+	<data name="Welcome_FS_Prepare" xml:space="preserve"><value>Preparando sistema de archivos…</value></data>
+	<data name="Welcome_DB_Migrating_Template" xml:space="preserve"><value>Migrando base de datos ({0})…</value></data>
+	<data name="Welcome_DB_Ready_Template" xml:space="preserve"><value>Base de datos {0} lista.</value></data>
+	<data name="Welcome_Catalog_Updating" xml:space="preserve"><value>Actualizando catálogo…</value></data>
+	<data name="Welcome_Catalog_Updated_Template" xml:space="preserve"><value>Catálogo actualizado (patch {0}).</value></data>
+	<data name="Welcome_Catalog_NoChanges_Template" xml:space="preserve"><value>Catálogo sin cambios (patch {0}).</value></data>
+	<data name="Welcome_Hotkeys_Registering" xml:space="preserve"><value>Registrando atajos…</value></data>
+	<data name="Welcome_Hotkeys_Registered" xml:space="preserve"><value>Atajos registrados.</value></data>
+	<data name="Welcome_Hotkeys_Warnings_Template" xml:space="preserve"><value>Atajos registrados con advertencias: {0}</value></data>
+	<data name="Welcome_LCU_Verifying" xml:space="preserve"><value>Verificando LCU…</value></data>
+	<data name="Welcome_LCU_NotAvailable" xml:space="preserve"><value>Abre el cliente de League of Legends e inicia sesión.</value></data>
+	<data name="Welcome_LCU_Available" xml:space="preserve"><value>LCU disponible.</value></data>
+	<data name="Welcome_Done" xml:space="preserve"><value>Listo. Abriendo configuración…</value></data>
+	<data name="Welcome_LoL_PathDetected_Template" xml:space="preserve"><value>Ruta LoL detectada: {0}</value></data>
+	<data name="Welcome_CriticalError_Template" xml:space="preserve"><value>Error crítico de arranque:
+{0}</value></data>
+</root>

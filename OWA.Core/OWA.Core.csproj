@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>net8.0-windows</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<AssemblyName>OWA.Core</AssemblyName>
+		<RootNamespace>OWA.Core</RootNamespace>
+	</PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Agents\" />
+    <Folder Include="Abstractions\" />
+  </ItemGroup>
+
+</Project>
